@@ -1,12 +1,13 @@
 ### Hi, I'm Abhishek
 
-Engineering lead in Bangalore, working remotely for a US fintech since 2024. I build Flutter apps, the tests that keep them honest, and AI-agent workflows that do real work, often on real hardware: card terminals, registers, Raspberry Pis.
+Engineering lead in Bangalore, working remotely for a US fintech since 2024. I design Flutter apps and the quality systems that keep them honest, lead the engineers who build them, and build AI-agent workflows that do real work, often on real hardware: card terminals, registers, Raspberry Pis.
 
 **What I work on**
 
 - **AI agents with guardrails.** Multi-agent build workflows (builder, reviewer and QA agents, a second model as blind reviewer, human approval gates, cost per round). I also decide where a model must *not* decide: in a payment test suite I designed, a program calls pass or fail, never an LLM.
-- **Flutter at scale.** App architecture (BLoC, go_router, get_it), a shared design system, and a large GetX-to-BLoC migration.
-- **Test automation.** Flutter integration tests with Patrol on device clouds, mutation testing, nightly end-to-end runs.
+- **Flutter at scale.** App architecture (BLoC, go_router, get_it), a shared design system used by three apps, a checkout engine behind three sale flows, and a 1,800-file GetX-to-BLoC migration.
+- **AI test generation.** A generator that ships a test suite only if it catches 80% of planted bugs and covers 90% of lines: about 350 to 11,800 tests in six months.
+- **Test automation.** Flutter integration tests with Patrol on device clouds, nightly end-to-end runs where QA fixes what it finds.
 - **Devices.** Android terminals over adb, edge camera software on Jetson Nano and Raspberry Pi, and code-first CAD with 3D printing.
 
 **Open source**
